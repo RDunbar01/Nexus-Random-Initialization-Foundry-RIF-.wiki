@@ -4,6 +4,8 @@
 
 HTTPS 브라우저 진입 페이지가 게시되었으며 초기 화면을 확인했습니다. 전체 WebGPU, Windows 또는 Radeon 작업 검증을 뜻하지는 않습니다. GitHub의 HTML 소스 보기에서는 앱이 실행되지 않습니다.
 
+네이티브 **2.9.1** 패키지는 main에 게시되었습니다. 이번 시작 수정으로 네이티브 제목 업데이트가 UI 타이머를 독점하지 않도록 했습니다. 브라우저 체험판은 변경 없는 **2.9 에디션**입니다. 이전 릴리스는 유지되지만 구성 요소를 섞지 마세요. 패키지 검토와 압축 해제 검사는 통과했으나 실제 Windows, WebView2, Radeon 및 전체 모델 검증은 아직 완료되지 않았습니다.
+
 링크를 열고 **Check WebGPU adapter**를 선택하세요. 처음 10초의 목표는 UI와 브라우저 기능을 확인하는 것이며, 모델 다운로드 완료나 학습·추론을 보장하는 것이 아닙니다. 로딩 시간은 연결 상태와 기기에 따라 달라집니다.
 
 **HTML 체험판에는 Python이 필요하지 않습니다. 네이티브 PyTorch 백엔드에는 전체 다운로드가 필요합니다.** 같은 릴리스의 Python 설치 프로그램과 모든 데이터 조각을 함께 보관하세요. HTML 안에서 Python이나 PyTorch는 실행되지 않습니다. WebGPU 지원, 로컬 입력 파일 및 모델 호환성 확인은 별도로 필요합니다.
@@ -16,7 +18,7 @@ HTTPS 브라우저 진입 페이지가 게시되었으며 초기 화면을 확�
 
 실제 Windows, WebView2, Radeon 및 전체 모델 검증은 아직 완료되지 않았습니다. 도우미의 조건이나 검사 통과가 모든 작업의 지원을 입증하지는 않습니다.
 
-**2.9.0 · 한국어**
+**2.9.1 · 한국어**
 
 게시된 릴리스 문서입니다. 아래 검증 범위와 제한을 확인하세요.
 
@@ -36,7 +38,7 @@ HTTPS 또는 지원되는 보안 localhost 출처에서 WebGPU 호환 브라우�
 
 ### 설치형 에디션
 
-릴리스 ZIP 전체를 압축 해제하고 설치 프로그램과 모든 데이터 조각의 배치를 유지하세요. 배포되는 각 구성 요소는 10,000,000바이트 미만이어야 하지만, 복원된 파일과 다운로드한 모델은 더 클 수 있습니다. 해당 버전의 패키지 명세와 설치 요약을 따르세요. 네이티브 PyTorch 설정과 테스트는 설치형 에디션에만 해당하며 HTML 단독 에디션의 기능이 아닙니다.
+[2.9.1 패키지](https://github.com/RDunbar01/Nexus-Random-Initialization-Foundry-RIF-/tree/main/releases/2.9.1)의 모든 파일을 제공된 배치 그대로 함께 다운로드하세요. 번호가 있는 모든 `.nxd` 데이터 파트를 [Start_Nexus.py](https://github.com/RDunbar01/Nexus-Random-Initialization-Foundry-RIF-/blob/main/releases/2.9.1/Start_Nexus.py) 옆에 두고 지원되는 Python으로 `python Start_Nexus.py`를 실행하세요. 확인하기 전에 [해당 가이드](https://github.com/RDunbar01/Nexus-Random-Initialization-Foundry-RIF-/blob/main/releases/2.9.1/README.md)와 설치 요약을 읽으세요. 각 `.nxd` 파트는 **10,000,000바이트 이하**이며 설치 전 개별 배포 파일은 **20,000,000바이트 미만**입니다. 전체 압축 파일, 복원된 앱, 설치된 파일과 다운로드한 모델은 더 클 수 있습니다. 다른 릴리스를 섞지 마세요. 네이티브 PyTorch 설정과 테스트는 설치형 에디션에만 해당하며 HTML 단독 체험판의 기능이 아닙니다.
 
 ## 측정 결과와 한계
 
